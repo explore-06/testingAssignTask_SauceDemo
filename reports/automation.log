@@ -1,0 +1,229 @@
+2026-06-27 02:16:06 [main] INFO  com.qa.config.ConfigReader - Configuration loaded successfully from: src/test/resources/config/config.properties
+2026-06-27 02:16:07 [main] INFO  com.qa.utils.ExtentReportManager - ExtentReports initialized. Report path: reports/ExtentReport.html
+2026-06-27 02:16:07 [main] INFO  com.qa.tests.BaseTest - === Test Suite Started ===
+2026-06-27 02:16:07 [main] INFO  com.qa.utils.DriverManager - Initializing chrome driver (headless=false)
+2026-06-27 02:16:10 [main] INFO  com.qa.utils.DriverManager - Driver initialized successfully: ChromeDriver
+2026-06-27 02:16:11 [main] INFO  com.qa.pages.LoginPage - Navigated to: https://www.saucedemo.com/
+2026-06-27 02:16:11 [main] INFO  com.qa.tests.BaseTest - === Starting test: testValidLogin ===
+2026-06-27 02:16:11 [main] INFO  com.qa.pages.LoginPage - Attempting login with username: 'standard_user'
+2026-06-27 02:16:12 [main] INFO  com.qa.utils.AssertionUtil - Asserting URL contains [TC_LOGIN_001: URL should contain 'inventory' after login]: url='https://www.saucedemo.com/inventory.html', fragment='inventory'
+2026-06-27 02:16:12 [main] INFO  com.qa.utils.AssertionUtil - Asserting [TC_LOGIN_001: Dashboard heading should be 'Products']: expected='Products', actual='Products'
+2026-06-27 02:16:12 [main] INFO  com.qa.utils.AssertionUtil - Asserting true [TC_LOGIN_001: App logo should be visible]: result=true
+2026-06-27 02:16:12 [main] INFO  com.qa.utils.AssertionUtil - Asserting true [TC_LOGIN_001: Cart icon should be visible]: result=true
+2026-06-27 02:16:12 [main] INFO  com.qa.utils.AssertionUtil - Asserting true [TC_LOGIN_001: Hamburger menu should be visible]: result=true
+2026-06-27 02:16:12 [main] INFO  com.qa.utils.AssertionUtil - Asserting true [TC_LOGIN_001: Products should be displayed on dashboard]: result=true
+2026-06-27 02:16:12 [main] INFO  com.qa.tests.BaseTest - TC_LOGIN_001 PASSED
+2026-06-27 02:16:12 [main] INFO  com.qa.tests.BaseTest - Test PASSED: testValidLogin
+2026-06-27 02:16:12 [main] INFO  com.qa.utils.DriverManager - Quitting WebDriver instance
+2026-06-27 02:16:13 [main] INFO  com.qa.tests.BaseTest - === Test completed: testValidLogin ===
+2026-06-27 02:16:13 [main] INFO  com.qa.utils.DriverManager - Initializing chrome driver (headless=false)
+2026-06-27 02:16:14 [main] INFO  com.qa.utils.DriverManager - Driver initialized successfully: ChromeDriver
+2026-06-27 02:16:15 [main] INFO  com.qa.pages.LoginPage - Navigated to: https://www.saucedemo.com/
+2026-06-27 02:16:15 [main] INFO  com.qa.tests.BaseTest - === Starting test: testInvalidLogin ===
+2026-06-27 02:16:15 [main] INFO  com.qa.pages.LoginPage - Attempting login with username: 'invalid_user'
+2026-06-27 02:16:16 [main] INFO  com.qa.utils.AssertionUtil - Asserting true [TC_LOGIN_002: Error message should be displayed]: result=true
+2026-06-27 02:16:16 [main] INFO  com.qa.utils.AssertionUtil - Asserting contains [TC_LOGIN_002: Error message text mismatch]: 'Epic sadface: Username and password do not match any user in this service' should contain 'Username and password do not match'
+2026-06-27 02:16:17 [main] INFO  com.qa.utils.AssertionUtil - Asserting true [TC_LOGIN_002: User should remain on login page]: result=true
+2026-06-27 02:16:17 [main] INFO  com.qa.tests.BaseTest - TC_LOGIN_002 PASSED
+2026-06-27 02:16:17 [main] INFO  com.qa.tests.BaseTest - Test PASSED: testInvalidLogin
+2026-06-27 02:16:17 [main] INFO  com.qa.utils.DriverManager - Quitting WebDriver instance
+2026-06-27 02:16:17 [main] INFO  com.qa.tests.BaseTest - === Test completed: testInvalidLogin ===
+2026-06-27 02:16:17 [main] INFO  com.qa.utils.DriverManager - Initializing chrome driver (headless=false)
+2026-06-27 02:16:18 [main] INFO  com.qa.utils.DriverManager - Driver initialized successfully: ChromeDriver
+2026-06-27 02:16:19 [main] INFO  com.qa.pages.LoginPage - Navigated to: https://www.saucedemo.com/
+2026-06-27 02:16:19 [main] INFO  com.qa.tests.BaseTest - === Starting test: testLockedOutUserLogin ===
+2026-06-27 02:16:19 [main] INFO  com.qa.pages.LoginPage - Attempting login with username: 'locked_out_user'
+2026-06-27 02:16:20 [main] INFO  com.qa.utils.AssertionUtil - Asserting true [TC_LOGIN_003: Error message should be displayed for locked user]: result=true
+2026-06-27 02:16:20 [main] INFO  com.qa.utils.AssertionUtil - Asserting contains [TC_LOGIN_003: Locked-out error message mismatch]: 'Epic sadface: Sorry, this user has been locked out.' should contain 'Sorry, this user has been locked out'
+2026-06-27 02:16:20 [main] INFO  com.qa.tests.BaseTest - TC_LOGIN_003 PASSED
+2026-06-27 02:16:20 [main] INFO  com.qa.tests.BaseTest - Test PASSED: testLockedOutUserLogin
+2026-06-27 02:16:20 [main] INFO  com.qa.utils.DriverManager - Quitting WebDriver instance
+2026-06-27 02:16:20 [main] INFO  com.qa.tests.BaseTest - === Test completed: testLockedOutUserLogin ===
+2026-06-27 02:16:21 [main] INFO  com.qa.utils.TestDataReader - Test data loaded from: src/test/resources/data/testdata.json
+2026-06-27 02:16:21 [main] INFO  com.qa.utils.DriverManager - Initializing chrome driver (headless=false)
+2026-06-27 02:16:22 [main] INFO  com.qa.utils.DriverManager - Driver initialized successfully: ChromeDriver
+2026-06-27 02:16:23 [main] INFO  com.qa.pages.LoginPage - Navigated to: https://www.saucedemo.com/
+2026-06-27 02:16:23 [main] INFO  com.qa.tests.BaseTest - === Starting test: testLoginEdgeCases ===
+2026-06-27 02:16:23 [main] INFO  com.qa.pages.LoginPage - Attempting login with username: ''
+2026-06-27 02:16:24 [main] INFO  com.qa.utils.AssertionUtil - Asserting true [Edge case [empty-both]: Error message should be shown]: result=true
+2026-06-27 02:16:25 [main] INFO  com.qa.utils.AssertionUtil - Asserting contains [Edge case [empty-both]: Error message mismatch]: 'Epic sadface: Username is required' should contain 'Epic sadface: Username is required'
+2026-06-27 02:16:25 [main] INFO  com.qa.utils.AssertionUtil - Asserting true [Edge case [empty-both]: User should remain on login page]: result=true
+2026-06-27 02:16:25 [main] INFO  com.qa.tests.BaseTest - Edge case [empty-both] passed
+2026-06-27 02:16:25 [main] INFO  com.qa.tests.BaseTest - Test PASSED: testLoginEdgeCases
+2026-06-27 02:16:25 [main] INFO  com.qa.utils.DriverManager - Quitting WebDriver instance
+2026-06-27 02:16:25 [main] INFO  com.qa.tests.BaseTest - === Test completed: testLoginEdgeCases ===
+2026-06-27 02:16:25 [main] INFO  com.qa.utils.DriverManager - Initializing chrome driver (headless=false)
+2026-06-27 02:16:26 [main] INFO  com.qa.utils.DriverManager - Driver initialized successfully: ChromeDriver
+2026-06-27 02:16:27 [main] INFO  com.qa.pages.LoginPage - Navigated to: https://www.saucedemo.com/
+2026-06-27 02:16:27 [main] INFO  com.qa.tests.BaseTest - === Starting test: testLoginEdgeCases ===
+2026-06-27 02:16:27 [main] INFO  com.qa.pages.LoginPage - Attempting login with username: 'standard_user'
+2026-06-27 02:16:28 [main] INFO  com.qa.utils.AssertionUtil - Asserting true [Edge case [empty-password]: Error message should be shown]: result=true
+2026-06-27 02:16:28 [main] INFO  com.qa.utils.AssertionUtil - Asserting contains [Edge case [empty-password]: Error message mismatch]: 'Epic sadface: Password is required' should contain 'Epic sadface: Password is required'
+2026-06-27 02:16:29 [main] INFO  com.qa.utils.AssertionUtil - Asserting true [Edge case [empty-password]: User should remain on login page]: result=true
+2026-06-27 02:16:29 [main] INFO  com.qa.tests.BaseTest - Edge case [empty-password] passed
+2026-06-27 02:16:29 [main] INFO  com.qa.tests.BaseTest - Test PASSED: testLoginEdgeCases
+2026-06-27 02:16:29 [main] INFO  com.qa.utils.DriverManager - Quitting WebDriver instance
+2026-06-27 02:16:29 [main] INFO  com.qa.tests.BaseTest - === Test completed: testLoginEdgeCases ===
+2026-06-27 02:16:29 [main] INFO  com.qa.utils.DriverManager - Initializing chrome driver (headless=false)
+2026-06-27 02:16:30 [main] INFO  com.qa.utils.DriverManager - Driver initialized successfully: ChromeDriver
+2026-06-27 02:16:31 [main] INFO  com.qa.pages.LoginPage - Navigated to: https://www.saucedemo.com/
+2026-06-27 02:16:31 [main] INFO  com.qa.tests.BaseTest - === Starting test: testLoginEdgeCases ===
+2026-06-27 02:16:31 [main] INFO  com.qa.pages.LoginPage - Attempting login with username: ''
+2026-06-27 02:16:33 [main] INFO  com.qa.utils.AssertionUtil - Asserting true [Edge case [empty-username]: Error message should be shown]: result=true
+2026-06-27 02:16:33 [main] INFO  com.qa.utils.AssertionUtil - Asserting contains [Edge case [empty-username]: Error message mismatch]: 'Epic sadface: Username is required' should contain 'Epic sadface: Username is required'
+2026-06-27 02:16:33 [main] INFO  com.qa.utils.AssertionUtil - Asserting true [Edge case [empty-username]: User should remain on login page]: result=true
+2026-06-27 02:16:33 [main] INFO  com.qa.tests.BaseTest - Edge case [empty-username] passed
+2026-06-27 02:16:33 [main] INFO  com.qa.tests.BaseTest - Test PASSED: testLoginEdgeCases
+2026-06-27 02:16:33 [main] INFO  com.qa.utils.DriverManager - Quitting WebDriver instance
+2026-06-27 02:16:33 [main] INFO  com.qa.tests.BaseTest - === Test completed: testLoginEdgeCases ===
+2026-06-27 02:16:33 [main] INFO  com.qa.utils.DriverManager - Initializing chrome driver (headless=false)
+2026-06-27 02:16:35 [main] INFO  com.qa.utils.DriverManager - Driver initialized successfully: ChromeDriver
+2026-06-27 02:16:35 [main] INFO  com.qa.pages.LoginPage - Navigated to: https://www.saucedemo.com/
+2026-06-27 02:16:35 [main] INFO  com.qa.tests.BaseTest - === Starting test: testLoginEdgeCases ===
+2026-06-27 02:16:35 [main] INFO  com.qa.pages.LoginPage - Attempting login with username: '' OR '1'='1'
+2026-06-27 02:16:37 [main] INFO  com.qa.utils.AssertionUtil - Asserting true [Edge case [invalid-input]: Error message should be shown]: result=true
+2026-06-27 02:16:37 [main] INFO  com.qa.utils.AssertionUtil - Asserting contains [Edge case [invalid-input]: Error message mismatch]: 'Epic sadface: Username and password do not match any user in this service' should contain 'Epic sadface: Username and password do not match any user in this service'
+2026-06-27 02:16:37 [main] INFO  com.qa.utils.AssertionUtil - Asserting true [Edge case [invalid-input]: User should remain on login page]: result=true
+2026-06-27 02:16:37 [main] INFO  com.qa.tests.BaseTest - Edge case [invalid-input] passed
+2026-06-27 02:16:37 [main] INFO  com.qa.tests.BaseTest - Test PASSED: testLoginEdgeCases
+2026-06-27 02:16:37 [main] INFO  com.qa.utils.DriverManager - Quitting WebDriver instance
+2026-06-27 02:16:37 [main] INFO  com.qa.tests.BaseTest - === Test completed: testLoginEdgeCases ===
+2026-06-27 02:16:37 [main] INFO  com.qa.utils.DriverManager - Initializing chrome driver (headless=false)
+2026-06-27 02:16:39 [main] INFO  com.qa.utils.DriverManager - Driver initialized successfully: ChromeDriver
+2026-06-27 02:16:40 [main] INFO  com.qa.pages.LoginPage - Navigated to: https://www.saucedemo.com/
+2026-06-27 02:16:40 [main] INFO  com.qa.tests.BaseTest - === Starting test: testLoginEdgeCases ===
+2026-06-27 02:16:40 [main] INFO  com.qa.pages.LoginPage - Attempting login with username: 'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa'
+2026-06-27 02:16:41 [main] INFO  com.qa.utils.AssertionUtil - Asserting true [Edge case [invalid-input]: Error message should be shown]: result=true
+2026-06-27 02:16:41 [main] INFO  com.qa.utils.AssertionUtil - Asserting contains [Edge case [invalid-input]: Error message mismatch]: 'Epic sadface: Username and password do not match any user in this service' should contain 'Epic sadface: Username and password do not match any user in this service'
+2026-06-27 02:16:42 [main] INFO  com.qa.utils.AssertionUtil - Asserting true [Edge case [invalid-input]: User should remain on login page]: result=true
+2026-06-27 02:16:42 [main] INFO  com.qa.tests.BaseTest - Edge case [invalid-input] passed
+2026-06-27 02:16:42 [main] INFO  com.qa.tests.BaseTest - Test PASSED: testLoginEdgeCases
+2026-06-27 02:16:42 [main] INFO  com.qa.utils.DriverManager - Quitting WebDriver instance
+2026-06-27 02:16:42 [main] INFO  com.qa.tests.BaseTest - === Test completed: testLoginEdgeCases ===
+2026-06-27 02:16:42 [main] INFO  com.qa.utils.DriverManager - Initializing chrome driver (headless=false)
+2026-06-27 02:16:44 [main] INFO  com.qa.utils.DriverManager - Driver initialized successfully: ChromeDriver
+2026-06-27 02:16:45 [main] INFO  com.qa.pages.LoginPage - Navigated to: https://www.saucedemo.com/
+2026-06-27 02:16:45 [main] INFO  com.qa.tests.BaseTest - === Starting test: testLoginEdgeCases ===
+2026-06-27 02:16:45 [main] INFO  com.qa.pages.LoginPage - Attempting login with username: 'user@#$%^&*()'
+2026-06-27 02:16:46 [main] INFO  com.qa.utils.AssertionUtil - Asserting true [Edge case [invalid-input]: Error message should be shown]: result=true
+2026-06-27 02:16:47 [main] INFO  com.qa.utils.AssertionUtil - Asserting contains [Edge case [invalid-input]: Error message mismatch]: 'Epic sadface: Username and password do not match any user in this service' should contain 'Epic sadface: Username and password do not match any user in this service'
+2026-06-27 02:16:47 [main] INFO  com.qa.utils.AssertionUtil - Asserting true [Edge case [invalid-input]: User should remain on login page]: result=true
+2026-06-27 02:16:47 [main] INFO  com.qa.tests.BaseTest - Edge case [invalid-input] passed
+2026-06-27 02:16:47 [main] INFO  com.qa.tests.BaseTest - Test PASSED: testLoginEdgeCases
+2026-06-27 02:16:47 [main] INFO  com.qa.utils.DriverManager - Quitting WebDriver instance
+2026-06-27 02:16:47 [main] INFO  com.qa.tests.BaseTest - === Test completed: testLoginEdgeCases ===
+2026-06-27 02:16:47 [main] INFO  com.qa.utils.DriverManager - Initializing chrome driver (headless=false)
+2026-06-27 02:16:49 [main] INFO  com.qa.utils.DriverManager - Driver initialized successfully: ChromeDriver
+2026-06-27 02:16:50 [main] INFO  com.qa.pages.LoginPage - Navigated to: https://www.saucedemo.com/
+2026-06-27 02:16:50 [main] INFO  com.qa.tests.BaseTest - === Starting test: testDashboardPageTitle ===
+2026-06-27 02:16:50 [main] INFO  com.qa.pages.LoginPage - Attempting login with username: 'standard_user'
+2026-06-27 02:16:52 [main] INFO  com.qa.utils.AssertionUtil - Asserting [TC_DASH_001: Browser page title should be 'Swag Labs']: expected='Swag Labs', actual='Swag Labs'
+2026-06-27 02:16:52 [main] INFO  com.qa.tests.BaseTest - TC_DASH_001 PASSED — Title: Swag Labs
+2026-06-27 02:16:52 [main] INFO  com.qa.tests.BaseTest - Test PASSED: testDashboardPageTitle
+2026-06-27 02:16:52 [main] INFO  com.qa.utils.DriverManager - Quitting WebDriver instance
+2026-06-27 02:16:52 [main] INFO  com.qa.tests.BaseTest - === Test completed: testDashboardPageTitle ===
+2026-06-27 02:16:52 [main] INFO  com.qa.utils.DriverManager - Initializing chrome driver (headless=false)
+2026-06-27 02:16:54 [main] INFO  com.qa.utils.DriverManager - Driver initialized successfully: ChromeDriver
+2026-06-27 02:16:55 [main] INFO  com.qa.pages.LoginPage - Navigated to: https://www.saucedemo.com/
+2026-06-27 02:16:55 [main] INFO  com.qa.tests.BaseTest - === Starting test: testDashboardUrl ===
+2026-06-27 02:16:55 [main] INFO  com.qa.pages.LoginPage - Attempting login with username: 'standard_user'
+2026-06-27 02:16:56 [main] INFO  com.qa.utils.AssertionUtil - Asserting URL contains [TC_DASH_002: URL should contain 'inventory.html']: url='https://www.saucedemo.com/inventory.html', fragment='inventory.html'
+2026-06-27 02:16:56 [main] INFO  com.qa.tests.BaseTest - TC_DASH_002 PASSED — URL: https://www.saucedemo.com/inventory.html
+2026-06-27 02:16:56 [main] INFO  com.qa.tests.BaseTest - Test PASSED: testDashboardUrl
+2026-06-27 02:16:56 [main] INFO  com.qa.utils.DriverManager - Quitting WebDriver instance
+2026-06-27 02:16:57 [main] INFO  com.qa.tests.BaseTest - === Test completed: testDashboardUrl ===
+2026-06-27 02:16:57 [main] INFO  com.qa.utils.DriverManager - Initializing chrome driver (headless=false)
+2026-06-27 02:16:58 [main] INFO  com.qa.utils.DriverManager - Driver initialized successfully: ChromeDriver
+2026-06-27 02:16:59 [main] INFO  com.qa.pages.LoginPage - Navigated to: https://www.saucedemo.com/
+2026-06-27 02:16:59 [main] INFO  com.qa.tests.BaseTest - === Starting test: testDashboardUiElements ===
+2026-06-27 02:16:59 [main] INFO  com.qa.pages.LoginPage - Attempting login with username: 'standard_user'
+2026-06-27 02:17:01 [main] INFO  com.qa.utils.AssertionUtil - Asserting [TC_DASH_003: Page heading should be 'Products']: expected='Products', actual='Products'
+2026-06-27 02:17:01 [main] INFO  com.qa.utils.AssertionUtil - Asserting true [TC_DASH_003: App logo/header should be visible]: result=true
+2026-06-27 02:17:01 [main] INFO  com.qa.utils.AssertionUtil - Asserting true [TC_DASH_003: Navigation hamburger menu should be visible]: result=true
+2026-06-27 02:17:01 [main] INFO  com.qa.utils.AssertionUtil - Asserting true [TC_DASH_003: Shopping cart icon should be visible]: result=true
+2026-06-27 02:17:01 [main] INFO  com.qa.utils.AssertionUtil - Asserting true [TC_DASH_003: Product list section should be visible]: result=true
+2026-06-27 02:17:01 [main] INFO  com.qa.tests.BaseTest - TC_DASH_003 PASSED
+2026-06-27 02:17:01 [main] INFO  com.qa.tests.BaseTest - Test PASSED: testDashboardUiElements
+2026-06-27 02:17:01 [main] INFO  com.qa.utils.DriverManager - Quitting WebDriver instance
+2026-06-27 02:17:01 [main] INFO  com.qa.tests.BaseTest - === Test completed: testDashboardUiElements ===
+2026-06-27 02:17:01 [main] INFO  com.qa.utils.DriverManager - Initializing chrome driver (headless=false)
+2026-06-27 02:17:03 [main] INFO  com.qa.utils.DriverManager - Driver initialized successfully: ChromeDriver
+2026-06-27 02:17:04 [main] INFO  com.qa.pages.LoginPage - Navigated to: https://www.saucedemo.com/
+2026-06-27 02:17:04 [main] INFO  com.qa.tests.BaseTest - === Starting test: testProductsLoaded ===
+2026-06-27 02:17:04 [main] INFO  com.qa.pages.LoginPage - Attempting login with username: 'standard_user'
+2026-06-27 02:17:06 [main] INFO  com.qa.utils.AssertionUtil - Asserting true [TC_DASH_004: Inventory should contain at least 1 product]: result=true
+2026-06-27 02:17:06 [main] INFO  com.qa.tests.BaseTest - TC_DASH_004 PASSED — 6 items found
+2026-06-27 02:17:06 [main] INFO  com.qa.tests.BaseTest - Test PASSED: testProductsLoaded
+2026-06-27 02:17:06 [main] INFO  com.qa.utils.DriverManager - Quitting WebDriver instance
+2026-06-27 02:17:06 [main] INFO  com.qa.tests.BaseTest - === Test completed: testProductsLoaded ===
+2026-06-27 02:17:06 [main] INFO  com.qa.utils.DriverManager - Initializing chrome driver (headless=false)
+2026-06-27 02:17:08 [main] INFO  com.qa.utils.DriverManager - Driver initialized successfully: ChromeDriver
+2026-06-27 02:17:09 [main] INFO  com.qa.pages.LoginPage - Navigated to: https://www.saucedemo.com/
+2026-06-27 02:17:09 [main] INFO  com.qa.tests.BaseTest - === Starting test: testAddItemToCartAndVerifyBadge ===
+2026-06-27 02:17:09 [main] INFO  com.qa.pages.LoginPage - Attempting login with username: 'standard_user'
+2026-06-27 02:17:10 [main] INFO  com.qa.pages.DashboardPage - Adding first item to cart
+2026-06-27 02:17:11 [main] INFO  com.qa.utils.AssertionUtil - Asserting true [TC_CART_001: Cart badge should be visible after adding item]: result=true
+2026-06-27 02:17:11 [main] INFO  com.qa.utils.AssertionUtil - Asserting [TC_CART_001: Cart badge should show count of 1]: expected='1', actual='1'
+2026-06-27 02:17:11 [main] INFO  com.qa.tests.BaseTest - TC_CART_001 PASSED — Product: Sauce Labs Backpack
+2026-06-27 02:17:11 [main] INFO  com.qa.tests.BaseTest - Test PASSED: testAddItemToCartAndVerifyBadge
+2026-06-27 02:17:11 [main] INFO  com.qa.utils.DriverManager - Quitting WebDriver instance
+2026-06-27 02:17:11 [main] INFO  com.qa.tests.BaseTest - === Test completed: testAddItemToCartAndVerifyBadge ===
+2026-06-27 02:17:11 [main] INFO  com.qa.utils.DriverManager - Initializing chrome driver (headless=false)
+2026-06-27 02:17:13 [main] INFO  com.qa.utils.DriverManager - Driver initialized successfully: ChromeDriver
+2026-06-27 02:17:14 [main] INFO  com.qa.pages.LoginPage - Navigated to: https://www.saucedemo.com/
+2026-06-27 02:17:14 [main] INFO  com.qa.tests.BaseTest - === Starting test: testCartItemDetails ===
+2026-06-27 02:17:14 [main] INFO  com.qa.pages.LoginPage - Attempting login with username: 'standard_user'
+2026-06-27 02:17:17 [main] INFO  com.qa.pages.DashboardPage - Adding 'Sauce Labs Backpack' to cart
+2026-06-27 02:17:18 [main] INFO  com.qa.pages.DashboardPage - Navigated to cart page
+2026-06-27 02:17:19 [main] INFO  com.qa.utils.AssertionUtil - Asserting URL contains [TC_CART_002: URL should contain 'cart']: url='https://www.saucedemo.com/cart.html', fragment='cart'
+2026-06-27 02:17:19 [main] INFO  com.qa.utils.AssertionUtil - Asserting [TC_CART_002: Cart page title should be 'Your Cart']: expected='Your Cart', actual='Your Cart'
+2026-06-27 02:17:19 [main] INFO  com.qa.utils.AssertionUtil - Asserting [TC_CART_002: Cart should contain exactly 1 item]: expected='1', actual='1'
+2026-06-27 02:17:19 [main] INFO  com.qa.utils.AssertionUtil - Asserting true [TC_CART_002: 'Sauce Labs Backpack' should be in cart]: result=true
+2026-06-27 02:17:19 [main] INFO  com.qa.tests.BaseTest - TC_CART_002 PASSED
+2026-06-27 02:17:19 [main] INFO  com.qa.tests.BaseTest - Test PASSED: testCartItemDetails
+2026-06-27 02:17:19 [main] INFO  com.qa.utils.DriverManager - Quitting WebDriver instance
+2026-06-27 02:17:20 [main] INFO  com.qa.tests.BaseTest - === Test completed: testCartItemDetails ===
+2026-06-27 02:17:20 [main] INFO  com.qa.utils.DriverManager - Initializing chrome driver (headless=false)
+2026-06-27 02:17:24 [main] INFO  com.qa.utils.DriverManager - Driver initialized successfully: ChromeDriver
+2026-06-27 02:17:27 [main] INFO  com.qa.pages.LoginPage - Navigated to: https://www.saucedemo.com/
+2026-06-27 02:17:27 [main] INFO  com.qa.tests.BaseTest - === Starting test: testCartPageUiElements ===
+2026-06-27 02:17:27 [main] INFO  com.qa.pages.LoginPage - Attempting login with username: 'standard_user'
+2026-06-27 02:17:30 [main] INFO  com.qa.pages.DashboardPage - Adding first item to cart
+2026-06-27 02:17:32 [main] INFO  com.qa.pages.DashboardPage - Navigated to cart page
+2026-06-27 02:17:32 [main] INFO  com.qa.utils.AssertionUtil - Asserting true [TC_CART_003: Checkout button should be visible]: result=true
+2026-06-27 02:17:32 [main] INFO  com.qa.utils.AssertionUtil - Asserting true [TC_CART_003: Continue Shopping button should be visible]: result=true
+2026-06-27 02:17:32 [main] INFO  com.qa.utils.AssertionUtil - Asserting true [TC_CART_003: Cart should contain at least one item]: result=true
+2026-06-27 02:17:32 [main] INFO  com.qa.tests.BaseTest - TC_CART_003 PASSED
+2026-06-27 02:17:32 [main] INFO  com.qa.tests.BaseTest - Test PASSED: testCartPageUiElements
+2026-06-27 02:17:32 [main] INFO  com.qa.utils.DriverManager - Quitting WebDriver instance
+2026-06-27 02:17:33 [main] INFO  com.qa.tests.BaseTest - === Test completed: testCartPageUiElements ===
+2026-06-27 02:17:33 [main] INFO  com.qa.utils.DriverManager - Initializing chrome driver (headless=false)
+2026-06-27 02:17:38 [main] INFO  com.qa.utils.DriverManager - Driver initialized successfully: ChromeDriver
+2026-06-27 02:17:41 [main] INFO  com.qa.pages.LoginPage - Navigated to: https://www.saucedemo.com/
+2026-06-27 02:17:41 [main] INFO  com.qa.tests.BaseTest - === Starting test: testLogoutRedirectsToLogin ===
+2026-06-27 02:17:41 [main] INFO  com.qa.pages.LoginPage - Attempting login with username: 'standard_user'
+2026-06-27 02:17:49 [main] INFO  com.qa.utils.AssertionUtil - Asserting URL contains [TC_LOGOUT_001: Should be on inventory page before logout]: url='https://www.saucedemo.com/inventory.html', fragment='inventory'
+2026-06-27 02:17:49 [main] INFO  com.qa.pages.MenuPage - Opening menu and logging out
+2026-06-27 02:17:52 [main] INFO  com.qa.pages.MenuPage - Logout successful
+2026-06-27 02:17:52 [main] INFO  com.qa.utils.AssertionUtil - Asserting URL contains [TC_LOGOUT_001: Should be redirected to login URL after logout]: url='https://www.saucedemo.com/', fragment='saucedemo.com'
+2026-06-27 02:17:52 [main] INFO  com.qa.utils.AssertionUtil - Asserting true [TC_LOGOUT_001: Login page should be displayed after logout]: result=true
+2026-06-27 02:17:52 [main] INFO  com.qa.utils.AssertionUtil - Asserting true [TC_LOGOUT_001: Username field should be visible on login page]: result=true
+2026-06-27 02:17:52 [main] INFO  com.qa.utils.AssertionUtil - Asserting true [TC_LOGOUT_001: Password field should be visible on login page]: result=true
+2026-06-27 02:17:52 [main] INFO  com.qa.tests.BaseTest - TC_LOGOUT_001 PASSED
+2026-06-27 02:17:52 [main] INFO  com.qa.tests.BaseTest - Test PASSED: testLogoutRedirectsToLogin
+2026-06-27 02:17:52 [main] INFO  com.qa.utils.DriverManager - Quitting WebDriver instance
+2026-06-27 02:17:55 [main] INFO  com.qa.tests.BaseTest - === Test completed: testLogoutRedirectsToLogin ===
+2026-06-27 02:17:55 [main] INFO  com.qa.utils.DriverManager - Initializing chrome driver (headless=false)
+2026-06-27 02:18:00 [main] INFO  com.qa.utils.DriverManager - Driver initialized successfully: ChromeDriver
+2026-06-27 02:18:03 [main] INFO  com.qa.pages.LoginPage - Navigated to: https://www.saucedemo.com/
+2026-06-27 02:18:03 [main] INFO  com.qa.tests.BaseTest - === Starting test: testProtectedPageNotAccessibleAfterLogout ===
+2026-06-27 02:18:03 [main] INFO  com.qa.pages.LoginPage - Attempting login with username: 'standard_user'
+2026-06-27 02:18:06 [main] INFO  com.qa.pages.MenuPage - Opening menu and logging out
+2026-06-27 02:18:08 [main] INFO  com.qa.pages.MenuPage - Logout successful
+2026-06-27 02:18:09 [main] INFO  com.qa.utils.AssertionUtil - Asserting true [TC_LOGOUT_002: User should not be able to access inventory page after logout]: result=true
+2026-06-27 02:18:09 [main] INFO  com.qa.tests.BaseTest - TC_LOGOUT_002 PASSED — Current URL after direct access attempt: https://www.saucedemo.com/inventory.html
+2026-06-27 02:18:09 [main] INFO  com.qa.tests.BaseTest - Test PASSED: testProtectedPageNotAccessibleAfterLogout
+2026-06-27 02:18:09 [main] INFO  com.qa.utils.DriverManager - Quitting WebDriver instance
+2026-06-27 02:18:10 [main] INFO  com.qa.tests.BaseTest - === Test completed: testProtectedPageNotAccessibleAfterLogout ===
+2026-06-27 02:18:12 [main] INFO  com.qa.utils.ExtentReportManager - ExtentReports flushed successfully.
+2026-06-27 02:18:12 [main] INFO  com.qa.tests.BaseTest - === Test Suite Finished — Report generated ===

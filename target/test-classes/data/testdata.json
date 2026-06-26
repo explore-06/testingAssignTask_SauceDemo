@@ -1,0 +1,69 @@
+{
+  "validUsers": [
+    {
+      "username": "standard_user",
+      "password": "secret_sauce",
+      "expectedTitle": "Swag Labs"
+    }
+  ],
+  "invalidUsers": [
+    {
+      "username": "wrong_user",
+      "password": "wrong_pass",
+      "expectedError": "Epic sadface: Username and password do not match any user in this service"
+    },
+    {
+      "username": "locked_out_user",
+      "password": "secret_sauce",
+      "expectedError": "Epic sadface: Sorry, this user has been locked out."
+    }
+  ],
+  "edgeCases": [
+    {
+      "id": "TC_LOGIN_003",
+      "username": "",
+      "password": "",
+      "expectedError": "Epic sadface: Username is required"
+    },
+    {
+      "id": "TC_LOGIN_004",
+      "username": "standard_user",
+      "password": "",
+      "expectedError": "Epic sadface: Password is required"
+    },
+    {
+      "id": "TC_LOGIN_005",
+      "username": "",
+      "password": "secret_sauce",
+      "expectedError": "Epic sadface: Username is required"
+    },
+    {
+      "id": "TC_LOGIN_006",
+      "username": "' OR '1'='1",
+      "password": "' OR '1'='1",
+      "expectedError": "Epic sadface: Username and password do not match any user in this service"
+    },
+    {
+      "id": "TC_LOGIN_007",
+      "username": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "password": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "expectedError": "Epic sadface: Username and password do not match any user in this service"
+    },
+    {
+      "id": "TC_LOGIN_008",
+      "username": "user@#$%^&*()",
+      "password": "pass!@#$%^",
+      "expectedError": "Epic sadface: Username and password do not match any user in this service"
+    }
+  ],
+  "products": [
+    {
+      "name": "Sauce Labs Backpack",
+      "price": "$29.99"
+    },
+    {
+      "name": "Sauce Labs Bike Light",
+      "price": "$9.99"
+    }
+  ]
+}

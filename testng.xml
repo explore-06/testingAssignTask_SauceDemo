@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="SauceDemo-AutomationAssignmen" verbose="1" thread-count="1" parallel="none">
+
+    <parameter name="browser" value="chrome"/>
+
+<!-- Login Tests Module-->
+        
+    <test name="Login Tests">
+        <classes>
+            <class name="com.qa.tests.LoginTest"/>
+        </classes>
+    </test>
+
+<!-- Dashboard Test case
+        -->
+    <test name="Dashboard Tests">
+        <classes>
+            <class name="com.qa.tests.DashboardTest"/>
+        </classes>
+    </test>
+
+
+       <!-- Cart Test cases (Option A)-->
+    
+    <test name="Cart Tests">
+        <classes>
+            <class name="com.qa.tests.CartTest"/>
+        </classes>
+    </test>
+    
+<!-- Logout Test cases (Option B)-->
+        
+    <test name="Logout Tests">
+        <classes>
+            <class name="com.qa.tests.LogoutTest"/>
+        </classes>
+    </test>
+
+</suite>

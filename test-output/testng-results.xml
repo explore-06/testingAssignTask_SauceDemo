@@ -1,0 +1,603 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="18" passed="18" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-06-27T02:16:07 IST" name="SauceDemo-AutomationAssignmen" finished-at="2026-06-27T02:18:10 IST" duration-ms="123229">
+    <groups>
+    </groups>
+    <test started-at="2026-06-27T02:16:07 IST" name="Login Tests" finished-at="2026-06-27T02:16:47 IST" duration-ms="40145">
+      <class name="com.qa.tests.LoginTest">
+        <test-method is-config="true" signature="setUp(java.lang.reflect.Method)[pri:0, instance:com.qa.tests.LoginTest@18cc679e]" started-at="2026-06-27T02:16:07 IST" name="setUp" finished-at="2026-06-27T02:16:11 IST" duration-ms="3919" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.qa.tests.LoginTest.testValidLogin()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testValidLogin()[pri:1, instance:com.qa.tests.LoginTest@18cc679e]" started-at="2026-06-27T02:16:11 IST" name="testValidLogin" description="TC_LOGIN_001 | Valid login with correct credentials" finished-at="2026-06-27T02:16:12 IST" duration-ms="1587" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidLogin -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.qa.tests.LoginTest@18cc679e]" started-at="2026-06-27T02:16:12 IST" name="tearDown" finished-at="2026-06-27T02:16:13 IST" duration-ms="271" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testValidLogin status=SUCCESS method=LoginTest.testValidLogin()[pri:1, instance:com.qa.tests.LoginTest@18cc679e] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.reflect.Method)[pri:0, instance:com.qa.tests.LoginTest@18cc679e]" started-at="2026-06-27T02:16:13 IST" name="setUp" finished-at="2026-06-27T02:16:15 IST" duration-ms="2220" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.qa.tests.LoginTest.testInvalidLogin()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testInvalidLogin()[pri:2, instance:com.qa.tests.LoginTest@18cc679e]" started-at="2026-06-27T02:16:15 IST" name="testInvalidLogin" description="TC_LOGIN_002 | Invalid login with wrong credentials" finished-at="2026-06-27T02:16:17 IST" duration-ms="1706" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testInvalidLogin -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.qa.tests.LoginTest@18cc679e]" started-at="2026-06-27T02:16:17 IST" name="tearDown" finished-at="2026-06-27T02:16:17 IST" duration-ms="306" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testInvalidLogin status=SUCCESS method=LoginTest.testInvalidLogin()[pri:2, instance:com.qa.tests.LoginTest@18cc679e] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.reflect.Method)[pri:0, instance:com.qa.tests.LoginTest@18cc679e]" started-at="2026-06-27T02:16:17 IST" name="setUp" finished-at="2026-06-27T02:16:19 IST" duration-ms="1904" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.qa.tests.LoginTest.testLockedOutUserLogin()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testLockedOutUserLogin()[pri:3, instance:com.qa.tests.LoginTest@18cc679e]" started-at="2026-06-27T02:16:19 IST" name="testLockedOutUserLogin" description="TC_LOGIN_003 | Login with locked-out user account" finished-at="2026-06-27T02:16:20 IST" duration-ms="1392" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLockedOutUserLogin -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.qa.tests.LoginTest@18cc679e]" started-at="2026-06-27T02:16:20 IST" name="tearDown" finished-at="2026-06-27T02:16:20 IST" duration-ms="331" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testLockedOutUserLogin status=SUCCESS method=LoginTest.testLockedOutUserLogin()[pri:3, instance:com.qa.tests.LoginTest@18cc679e] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.reflect.Method)[pri:0, instance:com.qa.tests.LoginTest@18cc679e]" started-at="2026-06-27T02:16:21 IST" name="setUp" finished-at="2026-06-27T02:16:23 IST" duration-ms="2213" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.qa.tests.LoginTest.testLoginEdgeCases(java.lang.String,java.lang.String,java.lang.String)]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testLoginEdgeCases(java.lang.String,java.lang.String,java.lang.String)[pri:4, instance:com.qa.tests.LoginTest@18cc679e]" started-at="2026-06-27T02:16:23 IST" name="testLoginEdgeCases" description="TC_LOGIN_004–009 | Edge case login scenarios" data-provider="edgeCaseData" finished-at="2026-06-27T02:16:25 IST" duration-ms="1689" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Epic sadface: Username is required]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginEdgeCases -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.qa.tests.LoginTest@18cc679e]" started-at="2026-06-27T02:16:25 IST" name="tearDown" finished-at="2026-06-27T02:16:25 IST" duration-ms="320" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testLoginEdgeCases status=SUCCESS method=LoginTest.testLoginEdgeCases(java.lang.String,java.lang.String,java.lang.String)[pri:4, instance:com.qa.tests.LoginTest@18cc679e] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.reflect.Method)[pri:0, instance:com.qa.tests.LoginTest@18cc679e]" started-at="2026-06-27T02:16:25 IST" name="setUp" finished-at="2026-06-27T02:16:27 IST" duration-ms="1990" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.qa.tests.LoginTest.testLoginEdgeCases(java.lang.String,java.lang.String,java.lang.String)]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testLoginEdgeCases(java.lang.String,java.lang.String,java.lang.String)[pri:4, instance:com.qa.tests.LoginTest@18cc679e]" started-at="2026-06-27T02:16:27 IST" name="testLoginEdgeCases" description="TC_LOGIN_004–009 | Edge case login scenarios" data-provider="edgeCaseData" finished-at="2026-06-27T02:16:29 IST" duration-ms="1639" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[standard_user]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Epic sadface: Password is required]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginEdgeCases -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.qa.tests.LoginTest@18cc679e]" started-at="2026-06-27T02:16:29 IST" name="tearDown" finished-at="2026-06-27T02:16:29 IST" duration-ms="302" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testLoginEdgeCases status=SUCCESS method=LoginTest.testLoginEdgeCases(java.lang.String,java.lang.String,java.lang.String)[pri:4, instance:com.qa.tests.LoginTest@18cc679e] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.reflect.Method)[pri:0, instance:com.qa.tests.LoginTest@18cc679e]" started-at="2026-06-27T02:16:29 IST" name="setUp" finished-at="2026-06-27T02:16:31 IST" duration-ms="2375" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.qa.tests.LoginTest.testLoginEdgeCases(java.lang.String,java.lang.String,java.lang.String)]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testLoginEdgeCases(java.lang.String,java.lang.String,java.lang.String)[pri:4, instance:com.qa.tests.LoginTest@18cc679e]" started-at="2026-06-27T02:16:31 IST" name="testLoginEdgeCases" description="TC_LOGIN_004–009 | Edge case login scenarios" data-provider="edgeCaseData" finished-at="2026-06-27T02:16:33 IST" duration-ms="1782" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[secret_sauce]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Epic sadface: Username is required]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginEdgeCases -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.qa.tests.LoginTest@18cc679e]" started-at="2026-06-27T02:16:33 IST" name="tearDown" finished-at="2026-06-27T02:16:33 IST" duration-ms="293" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testLoginEdgeCases status=SUCCESS method=LoginTest.testLoginEdgeCases(java.lang.String,java.lang.String,java.lang.String)[pri:4, instance:com.qa.tests.LoginTest@18cc679e] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.reflect.Method)[pri:0, instance:com.qa.tests.LoginTest@18cc679e]" started-at="2026-06-27T02:16:33 IST" name="setUp" finished-at="2026-06-27T02:16:35 IST" duration-ms="1972" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.qa.tests.LoginTest.testLoginEdgeCases(java.lang.String,java.lang.String,java.lang.String)]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testLoginEdgeCases(java.lang.String,java.lang.String,java.lang.String)[pri:4, instance:com.qa.tests.LoginTest@18cc679e]" started-at="2026-06-27T02:16:35 IST" name="testLoginEdgeCases" description="TC_LOGIN_004–009 | Edge case login scenarios" data-provider="edgeCaseData" finished-at="2026-06-27T02:16:37 IST" duration-ms="1700" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[' OR '1'='1]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[' OR '1'='1]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Epic sadface: Username and password do not match any user in this service]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginEdgeCases -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.qa.tests.LoginTest@18cc679e]" started-at="2026-06-27T02:16:37 IST" name="tearDown" finished-at="2026-06-27T02:16:37 IST" duration-ms="247" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testLoginEdgeCases status=SUCCESS method=LoginTest.testLoginEdgeCases(java.lang.String,java.lang.String,java.lang.String)[pri:4, instance:com.qa.tests.LoginTest@18cc679e] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.reflect.Method)[pri:0, instance:com.qa.tests.LoginTest@18cc679e]" started-at="2026-06-27T02:16:37 IST" name="setUp" finished-at="2026-06-27T02:16:40 IST" duration-ms="2244" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.qa.tests.LoginTest.testLoginEdgeCases(java.lang.String,java.lang.String,java.lang.String)]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testLoginEdgeCases(java.lang.String,java.lang.String,java.lang.String)[pri:4, instance:com.qa.tests.LoginTest@18cc679e]" started-at="2026-06-27T02:16:40 IST" name="testLoginEdgeCases" description="TC_LOGIN_004–009 | Edge case login scenarios" data-provider="edgeCaseData" finished-at="2026-06-27T02:16:42 IST" duration-ms="1998" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Epic sadface: Username and password do not match any user in this service]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginEdgeCases -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.qa.tests.LoginTest@18cc679e]" started-at="2026-06-27T02:16:42 IST" name="tearDown" finished-at="2026-06-27T02:16:42 IST" duration-ms="325" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testLoginEdgeCases status=SUCCESS method=LoginTest.testLoginEdgeCases(java.lang.String,java.lang.String,java.lang.String)[pri:4, instance:com.qa.tests.LoginTest@18cc679e] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.reflect.Method)[pri:0, instance:com.qa.tests.LoginTest@18cc679e]" started-at="2026-06-27T02:16:42 IST" name="setUp" finished-at="2026-06-27T02:16:45 IST" duration-ms="3188" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.qa.tests.LoginTest.testLoginEdgeCases(java.lang.String,java.lang.String,java.lang.String)]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testLoginEdgeCases(java.lang.String,java.lang.String,java.lang.String)[pri:4, instance:com.qa.tests.LoginTest@18cc679e]" started-at="2026-06-27T02:16:45 IST" name="testLoginEdgeCases" description="TC_LOGIN_004–009 | Edge case login scenarios" data-provider="edgeCaseData" finished-at="2026-06-27T02:16:47 IST" duration-ms="1601" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[user@#$%^&*()]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[pass!@#$%^]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Epic sadface: Username and password do not match any user in this service]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginEdgeCases -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.qa.tests.LoginTest@18cc679e]" started-at="2026-06-27T02:16:47 IST" name="tearDown" finished-at="2026-06-27T02:16:47 IST" duration-ms="223" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testLoginEdgeCases status=SUCCESS method=LoginTest.testLoginEdgeCases(java.lang.String,java.lang.String,java.lang.String)[pri:4, instance:com.qa.tests.LoginTest@18cc679e] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.qa.tests.LoginTest -->
+    </test> <!-- Login Tests -->
+    <test started-at="2026-06-27T02:16:47 IST" name="Dashboard Tests" finished-at="2026-06-27T02:17:06 IST" duration-ms="18880">
+      <class name="com.qa.tests.DashboardTest">
+        <test-method is-config="true" signature="setUp(java.lang.reflect.Method)[pri:0, instance:com.qa.tests.DashboardTest@5f7f2382]" started-at="2026-06-27T02:16:47 IST" name="setUp" finished-at="2026-06-27T02:16:50 IST" duration-ms="3235" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.qa.tests.DashboardTest.testDashboardPageTitle()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testDashboardPageTitle()[pri:1, instance:com.qa.tests.DashboardTest@5f7f2382]" started-at="2026-06-27T02:16:50 IST" name="testDashboardPageTitle" description="TC_DASH_001 | Verify browser page title after login" finished-at="2026-06-27T02:16:52 IST" duration-ms="1452" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDashboardPageTitle -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.qa.tests.DashboardTest@5f7f2382]" started-at="2026-06-27T02:16:52 IST" name="tearDown" finished-at="2026-06-27T02:16:52 IST" duration-ms="520" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testDashboardPageTitle status=SUCCESS method=DashboardTest.testDashboardPageTitle()[pri:1, instance:com.qa.tests.DashboardTest@5f7f2382] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.reflect.Method)[pri:0, instance:com.qa.tests.DashboardTest@5f7f2382]" started-at="2026-06-27T02:16:52 IST" name="setUp" finished-at="2026-06-27T02:16:55 IST" duration-ms="2815" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.qa.tests.DashboardTest.testDashboardUrl()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testDashboardUrl()[pri:2, instance:com.qa.tests.DashboardTest@5f7f2382]" started-at="2026-06-27T02:16:55 IST" name="testDashboardUrl" description="TC_DASH_002 | Verify URL after successful login" finished-at="2026-06-27T02:16:56 IST" duration-ms="1431" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDashboardUrl -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.qa.tests.DashboardTest@5f7f2382]" started-at="2026-06-27T02:16:56 IST" name="tearDown" finished-at="2026-06-27T02:16:57 IST" duration-ms="277" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testDashboardUrl status=SUCCESS method=DashboardTest.testDashboardUrl()[pri:2, instance:com.qa.tests.DashboardTest@5f7f2382] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.reflect.Method)[pri:0, instance:com.qa.tests.DashboardTest@5f7f2382]" started-at="2026-06-27T02:16:57 IST" name="setUp" finished-at="2026-06-27T02:16:59 IST" duration-ms="2378" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.qa.tests.DashboardTest.testDashboardUiElements()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testDashboardUiElements()[pri:3, instance:com.qa.tests.DashboardTest@5f7f2382]" started-at="2026-06-27T02:16:59 IST" name="testDashboardUiElements" description="TC_DASH_003 | Verify at least 3 UI elements on dashboard" finished-at="2026-06-27T02:17:01 IST" duration-ms="1898" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDashboardUiElements -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.qa.tests.DashboardTest@5f7f2382]" started-at="2026-06-27T02:17:01 IST" name="tearDown" finished-at="2026-06-27T02:17:01 IST" duration-ms="283" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testDashboardUiElements status=SUCCESS method=DashboardTest.testDashboardUiElements()[pri:3, instance:com.qa.tests.DashboardTest@5f7f2382] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.reflect.Method)[pri:0, instance:com.qa.tests.DashboardTest@5f7f2382]" started-at="2026-06-27T02:17:01 IST" name="setUp" finished-at="2026-06-27T02:17:04 IST" duration-ms="2885" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.qa.tests.DashboardTest.testProductsLoaded()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testProductsLoaded()[pri:4, instance:com.qa.tests.DashboardTest@5f7f2382]" started-at="2026-06-27T02:17:04 IST" name="testProductsLoaded" description="TC_DASH_004 | Verify products are loaded on dashboard" finished-at="2026-06-27T02:17:06 IST" duration-ms="1399" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testProductsLoaded -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.qa.tests.DashboardTest@5f7f2382]" started-at="2026-06-27T02:17:06 IST" name="tearDown" finished-at="2026-06-27T02:17:06 IST" duration-ms="285" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testProductsLoaded status=SUCCESS method=DashboardTest.testProductsLoaded()[pri:4, instance:com.qa.tests.DashboardTest@5f7f2382] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.qa.tests.DashboardTest -->
+    </test> <!-- Dashboard Tests -->
+    <test started-at="2026-06-27T02:17:06 IST" name="Cart Tests" finished-at="2026-06-27T02:17:33 IST" duration-ms="27396">
+      <class name="com.qa.tests.CartTest">
+        <test-method is-config="true" signature="setUp(java.lang.reflect.Method)[pri:0, instance:com.qa.tests.CartTest@1c32886a]" started-at="2026-06-27T02:17:06 IST" name="setUp" finished-at="2026-06-27T02:17:09 IST" duration-ms="2795" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.qa.tests.CartTest.testAddItemToCartAndVerifyBadge()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testAddItemToCartAndVerifyBadge()[pri:1, instance:com.qa.tests.CartTest@1c32886a]" started-at="2026-06-27T02:17:09 IST" name="testAddItemToCartAndVerifyBadge" description="TC_CART_001 | Add item to cart and verify cart badge count" finished-at="2026-06-27T02:17:11 IST" duration-ms="2247" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testAddItemToCartAndVerifyBadge -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.qa.tests.CartTest@1c32886a]" started-at="2026-06-27T02:17:11 IST" name="tearDown" finished-at="2026-06-27T02:17:11 IST" duration-ms="304" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testAddItemToCartAndVerifyBadge status=SUCCESS method=CartTest.testAddItemToCartAndVerifyBadge()[pri:1, instance:com.qa.tests.CartTest@1c32886a] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.reflect.Method)[pri:0, instance:com.qa.tests.CartTest@1c32886a]" started-at="2026-06-27T02:17:11 IST" name="setUp" finished-at="2026-06-27T02:17:14 IST" duration-ms="2837" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.qa.tests.CartTest.testCartItemDetails()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testCartItemDetails()[pri:2, instance:com.qa.tests.CartTest@1c32886a]" started-at="2026-06-27T02:17:14 IST" name="testCartItemDetails" description="TC_CART_002 | Open cart and validate selected item details" finished-at="2026-06-27T02:17:19 IST" duration-ms="5015" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCartItemDetails -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.qa.tests.CartTest@1c32886a]" started-at="2026-06-27T02:17:19 IST" name="tearDown" finished-at="2026-06-27T02:17:20 IST" duration-ms="779" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testCartItemDetails status=SUCCESS method=CartTest.testCartItemDetails()[pri:2, instance:com.qa.tests.CartTest@1c32886a] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.reflect.Method)[pri:0, instance:com.qa.tests.CartTest@1c32886a]" started-at="2026-06-27T02:17:20 IST" name="setUp" finished-at="2026-06-27T02:17:27 IST" duration-ms="6830" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.qa.tests.CartTest.testCartPageUiElements()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testCartPageUiElements()[pri:3, instance:com.qa.tests.CartTest@1c32886a]" started-at="2026-06-27T02:17:27 IST" name="testCartPageUiElements" description="TC_CART_003 | Verify cart page UI elements (checkout, continue shopping)" finished-at="2026-06-27T02:17:32 IST" duration-ms="5686" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCartPageUiElements -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.qa.tests.CartTest@1c32886a]" started-at="2026-06-27T02:17:32 IST" name="tearDown" finished-at="2026-06-27T02:17:33 IST" duration-ms="880" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testCartPageUiElements status=SUCCESS method=CartTest.testCartPageUiElements()[pri:3, instance:com.qa.tests.CartTest@1c32886a] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.qa.tests.CartTest -->
+    </test> <!-- Cart Tests -->
+    <test started-at="2026-06-27T02:17:33 IST" name="Logout Tests" finished-at="2026-06-27T02:18:10 IST" duration-ms="36707">
+      <class name="com.qa.tests.LogoutTest">
+        <test-method is-config="true" signature="initReport()[pri:0, instance:com.qa.tests.LogoutTest@452e26d0]" started-at="2026-06-27T02:16:06 IST" name="initReport" finished-at="2026-06-27T02:16:07 IST" duration-ms="523" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initReport -->
+        <test-method is-config="true" signature="setUp(java.lang.reflect.Method)[pri:0, instance:com.qa.tests.LogoutTest@452e26d0]" started-at="2026-06-27T02:17:33 IST" name="setUp" finished-at="2026-06-27T02:17:41 IST" duration-ms="7620" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.qa.tests.LogoutTest.testLogoutRedirectsToLogin()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testLogoutRedirectsToLogin()[pri:1, instance:com.qa.tests.LogoutTest@452e26d0]" started-at="2026-06-27T02:17:41 IST" name="testLogoutRedirectsToLogin" description="TC_LOGOUT_001 | Logout and verify redirect to login page" finished-at="2026-06-27T02:17:52 IST" duration-ms="11545" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLogoutRedirectsToLogin -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.qa.tests.LogoutTest@452e26d0]" started-at="2026-06-27T02:17:52 IST" name="tearDown" finished-at="2026-06-27T02:17:55 IST" duration-ms="3010" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testLogoutRedirectsToLogin status=SUCCESS method=LogoutTest.testLogoutRedirectsToLogin()[pri:1, instance:com.qa.tests.LogoutTest@452e26d0] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.reflect.Method)[pri:0, instance:com.qa.tests.LogoutTest@452e26d0]" started-at="2026-06-27T02:17:55 IST" name="setUp" finished-at="2026-06-27T02:18:03 IST" duration-ms="7059" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.qa.tests.LogoutTest.testProtectedPageNotAccessibleAfterLogout()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testProtectedPageNotAccessibleAfterLogout()[pri:2, instance:com.qa.tests.LogoutTest@452e26d0]" started-at="2026-06-27T02:18:03 IST" name="testProtectedPageNotAccessibleAfterLogout" description="TC_LOGOUT_002 | Protected page cannot be accessed after logout" finished-at="2026-06-27T02:18:09 IST" duration-ms="6708" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testProtectedPageNotAccessibleAfterLogout -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.qa.tests.LogoutTest@452e26d0]" started-at="2026-06-27T02:18:09 IST" name="tearDown" finished-at="2026-06-27T02:18:10 IST" duration-ms="739" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testProtectedPageNotAccessibleAfterLogout status=SUCCESS method=LogoutTest.testProtectedPageNotAccessibleAfterLogout()[pri:2, instance:com.qa.tests.LogoutTest@452e26d0] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="flushReport()[pri:0, instance:com.qa.tests.LogoutTest@452e26d0]" started-at="2026-06-27T02:18:10 IST" name="flushReport" finished-at="2026-06-27T02:18:12 IST" duration-ms="2409" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- flushReport -->
+      </class> <!-- com.qa.tests.LogoutTest -->
+    </test> <!-- Logout Tests -->
+  </suite> <!-- SauceDemo-AutomationAssignmen -->
+</testng-results>

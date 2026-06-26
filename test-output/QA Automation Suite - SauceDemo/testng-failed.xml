@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite thread-count="1" name="Failed suite [QA Automation Suite - SauceDemo]" guice-stage="DEVELOPMENT">
+  <parameter name="browser" value="chrome"/>
+  <test thread-count="1" name="Cart Tests(failed)">
+    <classes>
+      <class name="com.qa.tests.CartTest">
+        <methods>
+          <include name="testCartItemDetails"/>
+          <include name="flushReport"/>
+          <include name="setUp"/>
+          <include name="tearDown"/>
+          <include name="initReport"/>
+          <include name="testCartPageUiElements"/>
+        </methods>
+      </class> <!-- com.qa.tests.CartTest -->
+    </classes>
+  </test> <!-- Cart Tests(failed) -->
+  <test thread-count="1" name="Logout Tests(failed)">
+    <classes>
+      <class name="com.qa.tests.LogoutTest">
+        <methods>
+          <include name="flushReport"/>
+          <include name="testLogoutRedirectsToLogin"/>
+          <include name="setUp"/>
+          <include name="tearDown"/>
+          <include name="testProtectedPageNotAccessibleAfterLogout"/>
+          <include name="initReport"/>
+        </methods>
+      </class> <!-- com.qa.tests.LogoutTest -->
+    </classes>
+  </test> <!-- Logout Tests(failed) -->
+</suite> <!-- Failed suite [QA Automation Suite - SauceDemo] -->
